@@ -52,7 +52,7 @@ Participants build it themselves in Lab 3, and a ready-made copy is here as a fa
 
 📄 Read the full rules: [`skill/qc-checker/SKILL.md`](skill/qc-checker/SKILL.md)
 
-**Lab 3 files** (in [`lab-files/.../Lab3_qc_skill`](lab-files/Session2_Lab_Files/Lab3_qc_skill/))
+**Lab 3 files** (in [`lab-files/Lab3_qc_skill`](lab-files/Lab3_qc_skill/))
 
 | Step | Attach | Why |
 |:-:|---|---|
@@ -75,7 +75,7 @@ srmd-prompt-eng/
 ├── skill/
 │   ├── qc-checker/SKILL.md         the QC skill, readable on GitHub
 │   └── qc-checker.zip              the same skill, ready to upload to Claude
-└── lab-files/Session2_Lab_Files/   the lab files, unzipped
+└── lab-files/                      the lab files, unzipped
     ├── README_Step_Map.txt         which file goes in which step
     ├── Lab0_warmup/
     ├── Lab1_sop_report/
