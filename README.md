@@ -1,4 +1,4 @@
-# 🔍 The Seva Detective · Session 2
+# 🔍 The Seva Detective · Session 2 · Prompt & Context Engineering
 
 **SRMD USA AI Training · Session 2 · Prompt & Context Engineering**
 
